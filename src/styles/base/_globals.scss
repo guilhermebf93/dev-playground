@@ -1,0 +1,72 @@
+@use '../abstracts/mixins' as *;
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--color-bg);
+
+  text-rendering: optimizeLegibility;
+  --webkit-font-smoothing: antialiased;
+}
+
+main {
+  height: 100vh;
+  width: 100%;
+  max-width: 1200px;
+  padding: 10px;
+  margin: 0 auto;
+
+  @include flex-center;
+}
+
+::selection {
+  background: var(--color-primary);
+  color: white;
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-bg);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-surface-light);
+  border-radius: 999px;
+}
+
+/* Chrome, Edge, Safari */
+input[type='number']::-webkit-inner-spin-button,
+input[type='number']::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+/* Firefox */
+input[type='number'] {
+  appearance: textfield;
+  -moz-appearance: textfield;
+}
+
+code {
+  background-color: var(--color-surface);
+  color: var(--color-accent);
+  padding: .15rem .35rem;
+  border-radius: 4px;
+}
+
+pre {
+  background-color: var(--color-surface);
+  padding: 1rem;
+  border-radius: var(--border-radius-md);
+  overflow-x: auto;
+
+  code {
+    background: transparent;
+    padding: 0;
+  }
+}

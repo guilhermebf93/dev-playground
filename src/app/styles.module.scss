@@ -1,0 +1,13 @@
+@use '../styles/abstracts/mixins' as *;
+
+.container {
+  @include container;
+}
+
+.projectCards {
+  min-width: 450px;
+
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}

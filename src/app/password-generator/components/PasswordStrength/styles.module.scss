@@ -1,0 +1,41 @@
+.passStrength {
+
+  display: flex;
+  flex-direction: column;
+  gap: .8rem;
+
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: 1rem;
+
+  p {
+    font-size: 1rem;
+  }
+}
+
+.title {
+    display: inherit;
+    align-items: center;
+    gap: .9rem;
+}
+
+.bars {
+  display: flex;
+  gap: .35rem;
+}
+
+.bar {
+  flex: 1;
+
+  height: .45rem;
+
+  border-radius: 999px;
+
+  transition: .25s;
+  background-color: #ffffff;
+  opacity: .25;
+}
+
+.active {
+  opacity: 1;
+}
