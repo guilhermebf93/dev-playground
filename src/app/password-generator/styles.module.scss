@@ -5,20 +5,7 @@
 }
 
 .passGenerator {
-  width: 100%;
-  max-width: 800px;
-  padding: 2rem;
-  font-size: 1.3rem;
-
-  display: flex;
-  flex-direction: column;
-  gap: 0.7rem;
-
-  border: var(--color-border);
-  border-radius: var(--radius-md);
-
-  background: var(--color-surface);
-
+  @include subContainer;
 
   label {
     display: flex;

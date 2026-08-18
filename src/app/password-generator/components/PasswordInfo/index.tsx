@@ -1,6 +1,6 @@
 import { PasswordStrength } from '../PasswordStrength'
 
-import { passwordAnalysis } from '@/utils/password-analysis'
+import { passwordAnalysis } from '@/utils/password-generator/password-analysis'
 
 type PasswordInfoProps = {
   password: string

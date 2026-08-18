@@ -1,0 +1,42 @@
+@use '../../../../styles/abstracts/mixins' as *;
+
+.display {
+  @include flex-center;
+  flex-direction: column;
+
+  padding: 2rem;
+  margin: 0 auto;
+
+  min-width: 480px;
+  aspect-ratio: 1 / 1;
+  
+  border: 3px solid var(--color-border);
+  border-radius: 50%;
+  font-family: var(--font-mono)
+}
+
+.elapsedTime {
+  font-size: 5rem;
+  letter-spacing: var(--spacing-xs);
+  font-weight: 500;
+  text-align: center;
+}
+
+.miliseconds {
+  font-size: 1.5rem;
+  font-weight: 400;
+}
+
+.borderRunning {
+  border-color: var(--color-success);
+}
+
+.runningText {
+  font-weight: 200;
+  font-size: 1.8rem;
+  font-style: italic;
+}
+
+.runningTextActive {
+  color: var(--color-success);
+}

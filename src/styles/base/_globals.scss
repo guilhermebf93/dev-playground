@@ -19,6 +19,11 @@ main {
   margin: 0 auto;
 
   @include flex-center;
+  flex-direction: column;
+
+  h1 {
+    font-family: var(--font-mono);
+  }
 }
 
 ::selection {

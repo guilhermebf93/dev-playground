@@ -4,17 +4,17 @@ export const projects: Project[] = [
   {
     slug: 'password-generator',
     title: '🔑 Password Generator',
-    description: 'Random password generator',
-    tags: ['String', 'Shuffle', 'Test', 'Validation'],
+    description: 'Generate secure random passwords',
+    tags: ['String', 'Shuffle', 'Validation'],
     status: 'completed',
     complexity: 'simple'
   },
   {
     slug: 'stopwatch',
     title: '⏱️ Stopwatch',
-    description: 'Simple stopwatch',
-    tags: ['setTimeout', 'localStorage'],
-    status: 'planned',
+    description: 'Track time with laps and history',
+    tags: ['Timers', 'Custom Hooks'],
+    status: 'completed',
     complexity: 'simple'
   }
 ]

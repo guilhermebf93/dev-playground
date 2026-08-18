@@ -1,0 +1,18 @@
+@use '../../styles/abstracts/mixins' as *;
+
+.stopwatch {
+  @include subContainer;
+
+  flex-direction: row;
+  justify-content: space-between;
+
+  gap: 5rem;
+  margin: 10px;
+  height: calc(100vh - 10px);
+}
+
+.stopwatchSection {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}

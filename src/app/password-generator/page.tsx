@@ -3,7 +3,7 @@ import styles from './styles.module.scss'
 
 import { Copy, Check } from 'lucide-react'
 import { UPPER, LOWER, NUMBERS, SYMBOLS } from '@/constants/password-base'
-import { validateChars } from '@/utils/password-analysis'
+import { validateChars } from '@/utils/password-generator/password-analysis'
 
 import { PasswordInfo } from './components/PasswordInfo'
 
